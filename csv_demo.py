@@ -24,4 +24,5 @@ with open(csv_file, mode='r', encoding='UTF8') as file:
     csv_reader = csv.reader(file)
     print("\nCSV Content:")
     for row in csv_reader:
+
         print(row)
